@@ -1,8 +1,8 @@
 
 <div align="center">
 
-![Uploading ywzx-n-8vOVhdmVyvFBgKzFUplistbCLz9pEGKI4XhT7Bt-0ZuOxF-KhUsbR1wpKI-A42_Bmyg6LEvJchjdvLBXTME87GIEL2iRH55KMZZ-uSPnhFUAKDRuwhVY8cw8CADiRWc56LzKz0I5OVAaOVZgYnt9cX2K0fw4AXIjg2xLsEoHr-en91b6L5vjhvq8j.jpg…]()
 
+<img width="1891" height="857" alt="Sajt0nLrazoL_FzElAAC-M_hdhAy_FVFI5sUpaP3BzExTrqLFtTl8N00i6tBs6b5Oeleg4YL2hKSQqwNJIBjc8KjCc3C7K8KCAXiriuvWtLfct2Q8FqruHw0OBYpwaHl_Fer7WLh3SbrUUEVXnzk4pID5LT73B0xKyl2O51dm_mEZ6q_0drfHmhGua56d-f2" src="https://github.com/user-attachments/assets/f5e4ea3d-7ed7-4633-8524-6990c76d5f17" />
 
 
 
