@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ndi-tech/ndi-tech/main/profile-banner.png" width="100%" alt="Grae-X Labs">
+<img width="2166" height="1080" alt="cj9wPcZf_hkEHVxWy1ibPOdNpXOTV6GUwjUS27nu_0sg2kFB0geqj_7O53wCrMpDZmxvDy05UMnOg_mSvFfSroXTeKIeNNLw-t5m3qgXFpabFzMAByKOrD5BNY0FEspltvW-U1ZplXxjwpEOJ5SogUdzLJz_bd5F7-gsiroNSPv2k2Xpt8L8kZ-X2sgtfGaU" src="https://github.com/user-attachments/assets/91ab4414-26ff-4fea-9d07-4fe9138cf142" />
+
 
 <br>
 
