@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="profile-banner.png" width="100%" alt="Grae-X Labs">
+<img src="https://raw.githubusercontent.com/ndi-tech/ndi-tech/main/profile-banner.png" width="100%" alt="Grae-X Labs">
 
 <br>
 
